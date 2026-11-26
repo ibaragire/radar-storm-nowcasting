@@ -1,12 +1,4 @@
 """Radar storm nowcasting practical: ConvLSTM ensemble vs persistence and optical flow.
-
-Setup:
-    pip install torch pysteps h5py netCDF4 pyproj opencv-python-headless pillow scipy matplotlib
-    git clone --depth 1 https://github.com/pySTEPS/pysteps-data.git
-Run:
-    python nowcast_practical.py pysteps-data
-    python plot_results.py
-
 This is a small proof of concept (a few storm events, European radars).
 """
 import glob, json, sys, time
