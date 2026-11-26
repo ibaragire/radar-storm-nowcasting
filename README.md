@@ -9,7 +9,7 @@ Methods compared: persistence, optical flow, and a 3-member ConvLSTM ensemble.
 
 ## Limitations
 
-- Uses a few European radar events. The results do **not** apply to East Africa.
+- Uses a few European radar events. The results do **not** apply specifically to microclimate.
 - Radar only. Satellite, lightning and rain-gauge data are not yet included.
 - Very small training set. Not suitable for real storm warnings.
 
